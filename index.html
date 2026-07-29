@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><title>Vietnam Construction Radar — June 2026</title>
+<meta charset="utf-8"><title>Vietnam Construction Radar — July 2026</title>
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 :root{--bg:#0b0d10;--panel:#12161c;--panel2:#1a1f27;--text:#e8ecf1;--muted:#8b95a3;
@@ -125,7 +126,7 @@ footer b{color:var(--muted)}
 <body>
 <header class="top">
   <h1><span class="dot"></span>🇻🇳 Vietnam Radar</h1>
-  <span class="meta">Construction demand · policy · players — offshore digital-engineering lens<br>research pass: 12 Jun 2026</span>
+  <span class="meta">Construction demand · policy · players — offshore digital-engineering lens<br>research pass: 30 Jul 2026</span>
 </header>
 
 <div class="intro">
@@ -152,7 +153,7 @@ footer b{color:var(--muted)}
 <div class="gsec" id="tokyublock"></div>
 
 <footer>
-  Hand-researched from public sources (VIR, VnExpress/VietnamPlus, ministry releases, ENR, company sites) — <b>verify via each source link before acting</b>; VND↔USD figures are approximate conversions at time of writing. Last research pass 12 June 2026.
+  Hand-researched from public sources (VIR, VnExpress/VietnamPlus, ministry releases, ENR, company sites) — <b>verify via each source link before acting</b>; VND↔USD figures are approximate conversions at time of writing. Last research pass 30 July 2026.
 </footer>
 
 <script>
@@ -164,76 +165,78 @@ const LANES = {
 };
 
 const macro = [
-  {n:'₫1,008T', l:'2026 public investment plan', hint:'record · +₫93T vs 2025'},
-  {n:'+44.6%',  l:'Q1 disbursement YoY', c:'var(--green)'},
-  {n:'US$24.8B',l:'Hi-tech FDI · 5M 2026', hint:'+34.9% YoY', c:'var(--green)'},
+  {n:'₫1,080T', l:'2026 public investment plan', hint:'record · +₫175T vs 2025'},
+  {n:'36%',     l:'H1 disbursement · ₫357T', hint:'≈US$13.6B out the door', c:'var(--green)'},
+  {n:'US$34.7B',l:'Registered FDI · H1 2026', hint:'+61% YoY', c:'var(--green)'},
   {n:'>500MW',  l:'DC pipeline', c:'var(--accent2)'},
-  {n:'17.2%',   l:'GDP under construction-ministry sectors'},
+  {n:'1 Jul 2026', l:'New Construction Law in force', hint:'BIM + digital submission'},
 ];
 
 const demand = [
   {id:'hsr', name:'North–South High-Speed Rail', lane:'transport',
-   stage:'contractor selection', scale:'≈US$67B', when:'groundbreak late 2026',
+   stage:'consultants being appointed', scale:'≈US$67B', when:'contracts signed by 31 Dec 2026',
    web:'https://en.wikipedia.org/wiki/North%E2%80%93South_express_railway',
-   why:"1,541 km Hanoi (Ngoc Hoi) → HCMC (Thu Thiem) across 15 provinces — the largest infrastructure project in Vietnamese history, approved Nov 2024. Ministry of Construction is shortlisting 4–5 major Chinese contractors to JV with Vietnamese firms; technical-design consultancy packages already letting.",
-   angle:"International design JVs (Artelia+INECO landed a consultancy slot) will need in-country digital/BIM production at scale — rail packages are civil/structural + coordination-heavy, a direct fit for Vietnam-based C&S and BIM production teams.",
+   why:"1,541 km Hanoi (Ngoc Hoi) → HCMC (Thu Thiem) across 15 provinces — the largest infrastructure project in Vietnamese history, approved Nov 2024. The programme is now in its consultancy phase: the feasibility-study consultant had to be picked by <b>30 June 2026</b>, and Government requires <b>contractor selection and contract signing before 31 Dec 2026</b>. Construction runs across 2026–2035 with land clearance to complete in Q4 2028.",
+   angle:"International design JVs (Artelia+INECO landed a consultancy slot) will need in-country digital/BIM production at scale — rail packages are civil/structural + coordination-heavy, a direct fit for Vietnam-based C&S and BIM production teams. The feasibility study alone runs ~30 months, so drafting demand starts well before first concrete.",
    signals:[
-     {date:'Q2 2026', text:'MoC targets contractor selection in Q2 2026 — happening now.', src:'https://theinvestor.vn/vietnam-targets-q2-2026-contractor-selection-for-north-south-high-speed-railway-d18649.html', change:'new'},
-     {date:'Dec 2025', text:'Groundbreaking confirmed for late 2026; design-consultancy selection for component 2 due Jan 2026.', src:'https://english.vov.vn/en/economy/north-south-high-speed-railway-project-to-break-ground-in-late-2026-post1257566.vov', change:null},
-     {date:'Feb 2026', text:'Artelia + INECO (Spain) + a local rail-construction partner announced on HSR consultancy — international engineering is landing.', src:'https://www.arteliagroup.com/wp-content/uploads/2026/02/Artelia-Press-Release-High-speed-Rail-Vietnam-25-February-2026.pdf', change:'new'},
+     {date:'Jun 2026', text:'Feasibility-study consultant selection had to complete by 30 Jun 2026; contractor selection and contract signing required before 31 Dec 2026.', src:'https://vietnamnet.vn/en/vietnam-targets-june-milestone-for-north-south-bullet-train-project-2520393.html', change:'new'},
+     {date:'Jun 2026', text:'Feasibility study scoped at ~30 months from signing (interim report at 12 months) — land clearance to finish Q4 2028.', src:'https://vietnamnet.vn/en/vietnam-targets-june-milestone-for-north-south-bullet-train-project-2520393.html', change:'new'},
+     {date:'2026', text:'Consultancy packages drew international bidders; MoC had targeted Q2-2026 contractor selection.', src:'https://theinvestor.vn/vietnam-targets-q2-2026-contractor-selection-for-north-south-high-speed-railway-d18649.html', change:null},
+     {date:'Feb 2026', text:'Artelia + INECO (Spain) + a local rail-construction partner announced on HSR consultancy — international engineering is landing.', src:'https://www.arteliagroup.com/wp-content/uploads/2026/02/Artelia-Press-Release-High-speed-Rail-Vietnam-25-February-2026.pdf', change:null},
    ]},
   {id:'longthanh', name:'Long Thanh International Airport', lane:'transport',
-   stage:'74% built · fit-out phase', scale:'≈US$16B programme', when:'commercial ops Q4 2026',
+   stage:'runway 2 finishing · systems fit-out', scale:'≈US$16B programme', when:'commercial ops Dec 2026',
    web:'https://en.wikipedia.org/wiki/Long_Thanh_International_Airport',
-   why:"Vietnam's biggest aviation project: runway 1 done (Apr 2025), technical opening held 19 Dec 2025, 9,000 workers on site, second runway due Jun 2026. PM pushing full completion Q3 2026 → commercial operation Q4 2026. Phase 2 + the surrounding airport-city follow immediately.",
-   angle:"The build is moving from structure to the MEP/fit-out wave — coordination-intensive scope to international standards, plus a satellite-city pipeline (hotels, logistics, retail) around it for years.",
+   why:"Vietnam's biggest aviation project. Runway 1 was completed and used for technical test flights in Dec 2025. The <b>second runway slipped from end-June to end-September 2026</b> (4 km × 75 m); runway lighting and aviation equipment install starts August, integrated trial operations run in September, and commercial service is set for <b>December 2026</b> — a hard PM deadline. Phase 2 and the surrounding airport-city follow immediately.",
+   angle:"The build has moved from structure into the MEP/systems/fit-out wave — coordination-intensive scope to international standards — plus a satellite-city pipeline (hotels, logistics, retail) around it for years after handover.",
    signals:[
-     {date:'Mar 2026', text:'74% complete; PM orders completion in Q3 2026 so ops can start in Q4.', src:'https://www.vietnam.vn/en/thu-tuong-yeu-cau-hoan-thanh-san-bay-long-thanh-trong-quy-iii-2026', change:'new'},
-     {date:'2026', text:'Commercial launch guided for late 2026.', src:'https://en.baochinhphu.vn/long-thanh-intl-airport-set-for-commercial-launch-by-late-2026-111260330102151795.htm', change:null},
-     {date:'Jun 2026', text:'Second runway set for completion by June 2026.', src:'https://dongnai.gov.vn/en/news/Economic-Data-Social/second-runway-of-long-thanh-airport-set-for-completion-by-june-2026-6741.html', change:null},
+     {date:'Jul 2026', text:'Second runway now tracking to completion end-September; equipment and lighting install from August.', src:'https://vietnamnews.vn/economy/1796302/long-thanh-airport-s-second-runway-to-be-completed-in-september.html', change:'new'},
+     {date:'Jul 2026', text:'Integrated trial operations scheduled September to test runway/terminal/systems before December commercial service.', src:'https://vietnamnews.vn/economy/1796302/long-thanh-airport-s-second-runway-to-be-completed-in-september.html', change:'new'},
+     {date:'Jun 2026', text:'PM sets a hard deadline for commercial flights by late 2026; phase 1 ops targeted Q4.', src:'https://e.vnexpress.net/news/news/traffic/vietnam-pm-sets-hard-deadline-for-long-thanh-airport-to-launch-commercial-flights-by-late-2026-5056219.html', change:'updated'},
    ]},
   {id:'hcmc-metro', name:'HCMC Metro build-out', lane:'transport',
-   stage:'2 groundbreakings done · 2 more in 2026', scale:'₫52T (Line 2 alone)', when:'next start: 30 Jun 2026',
+   stage:'3 starts done · more queued', scale:'US$17B · six lines & segments', when:'all under way by Dec 2026',
    web:'https://en.wikipedia.org/wiki/HCMC_Metro',
-   why:"Line 2 Ben Thanh–Tham Luong broke ground 15 Jan 2026 (11.3 km, 11 stations, city-funded, ~2030 service); Ben Thanh–Thu Thiem section followed 29 Apr. Thu Thiem–Long Thanh airport rail starts 30 Jun 2026, Line 6 phase 1 on 31 Dec, Line 1 extension to Binh Duong in Dec. Target: three lines done before 2030.",
+   why:"Line 2 Ben Thanh–Tham Luong broke ground 15 Jan 2026 (11.3 km, 11 stations, city-funded, ~2030 service); Ben Thanh–Thu Thiem followed 29 Apr. The city ordered the <b>Thu Thiem–Long Thanh airport rail to start before 2 July 2026</b> — 47.7 km, 19 stations (2 underground, 17 elevated), 11.5 km in HCMC and 36.2 km in Dong Nai, delivered PPP with 2030 completion. Line 6 phase 1 and the Line 1 extension to Binh Duong are queued for December. The city has committed <b>US$17B across six lines and segments</b>.",
    angle:"Metro packages attract the international contractor tier (Gamuda, John Holland class) that already buys offshore BIM coordination in Australia — a Vietnam metro reference compounds across both markets.",
    signals:[
-     {date:'Jan 2026', text:'US$1.8B Line 2 groundbreaking — first fully self-funded HCMC metro line.', src:'https://en.vietnamplus.vn/hcm-city-to-break-ground-on-18-billion-usd-metro-line-2-in-early-2026-post332500.vnp', change:null},
-     {date:'Jun 2026', text:'Four more urban-rail starts queued: Thu Thiem–Long Thanh (30 Jun), Line 6 P1 (31 Dec), Line 1 ext (Dec).', src:'https://vir.com.vn/ho-chi-minh-city-to-start-construction-on-four-urban-railway-lines-154315.html', change:'new'},
-     {date:'2026', text:'City roadmap: complete 3 metro lines before 2030.', src:'https://en.vietnamplus.vn/hcm-city-sets-forth-solutions-to-complete-3-metro-lines-before-2030-post332976.vnp', change:null},
+     {date:'Jul 2026', text:'Thu Thiem–Long Thanh airport rail ordered to commence before 2 Jul 2026 — 47.7 km, 19 stations, PPP model.', src:'https://e.vnexpress.net/news/news/traffic/construction-of-metro-line-from-hcmc-to-long-thanh-airport-to-begin-before-july-2-5074689.html', change:'new'},
+     {date:'2026', text:'HCMC commits US$17B across six metro lines and segments.', src:'https://en.sggp.org.vn/hcmc-to-invest-us17-billion-in-six-metro-lines-and-segments-post124315.html', change:'new'},
+     {date:'Jan 2026', text:'US$1.8B Line 2 groundbreaking — first fully self-funded HCMC metro line, European technology.', src:'https://theinvestor.vn/hcmc-breaks-ground-on-metro-line-2-adopts-advanced-european-technology-d18129.html', change:null},
    ]},
   {id:'hanoi-metro', name:'Hanoi Metro Line 2 + pipeline', lane:'transport',
    stage:'under construction', scale:'US$1.3B (first segment)', when:'opens 2029',
    web:'https://en.wikipedia.org/wiki/Hanoi_Metro',
-   why:"Line 2 Nam Thang Long–Tran Hung Dao broke ground Oct 2025 — 9 km underground through the historic core, 10 stations, 2029 target. Hanoi aims for 96.8 km across Lines 2/3.1/5 by 2030 with another 301 km in investment prep; only 21.5 km operates today, so the gap IS the pipeline.",
+   why:"Line 2 Nam Thang Long–Tran Hung Dao broke ground Oct 2025 — 9 km underground through the historic core, 10 stations, 2029 target. Hanoi aims for 96.8 km across Lines 2/3.1/5 by 2030 with another 301 km in investment prep; only 21.5 km operates today, so the gap IS the pipeline. The capital is also spending fastest in the country — <b>₫64T disbursed in H1 2026, >53% of its annual plan</b>, its best mid-year rate in years.",
    angle:"Underground works through the old quarter mean heavy utilities and structures coordination — demand sitting right next to Hanoi-based delivery teams.",
    signals:[
+     {date:'Jul 2026', text:'Hanoi disbursed ₫64T (≈US$2.4B) public investment in H1 2026 — >53% of plan, highest mid-year rate in years.', src:'https://en.vietnamplus.vn/public-investment-drives-hanois-growth-momentum-post348275.vnp', change:'new'},
      {date:'Oct 2025', text:'US$1.3B Line 2 segment groundbreaking through the historic core.', src:'https://www.enr.com/articles/61577-hanoi-breaks-ground-on-13b-metro-line-2-segment-through-historic-core', change:null},
      {date:'2026', text:'96.8 km targeted by 2030; 301 km more in preparation (~US$100B+ long-run programme).', src:'https://en.vneconomy.vn/hanois-ambitious-plan-for-metro-line-projects.htm', change:null},
    ]},
 
-  {id:'fdi-surge', name:'Hi-tech FDI surge', lane:'industrial',
-   stage:'record inflow', scale:'US$24.8B in 5 months', when:'+34.9% YoY',
+  {id:'fdi-surge', name:'FDI surge — record H1', lane:'industrial',
+   stage:'record inflow', scale:'US$34.65B registered', when:'+61% YoY',
    web:'',
-   why:"High-tech FDI hit US$24.81B in the first five months of 2026, up 34.9% — semiconductors, electronics and AI projects leading. Every fab, plant and campus in that number is a coordination-heavy industrial build procured to international standards.",
-   angle:"Industrial FDI clients (Japanese, Korean, US) procure internationally and pay internationally — the most offshore-BIM-shaped demand in the country, and Japanese-group credentials open Japanese doors.",
+   why:"Vietnam registered <b>US$34.65B of FDI in H1 2026, up 61% YoY</b>, with 2,013 newly licensed projects worth US$17.39B (+87.2% in capital). Disbursed FDI hit <b>US$13.03B (+11.2%)</b> — the highest first-half implementation in at least 18 years. Manufacturing and processing took 82.6% of the money that actually landed. Every plant and campus in those numbers is a coordination-heavy industrial build procured to international standards.",
+   angle:"Industrial FDI clients (Japanese, Korean, US) procure internationally and pay internationally — the most offshore-BIM-shaped demand in the country. Watch <b>disbursed</b> rather than registered: disbursement is when drawings are needed.",
    signals:[
-     {date:'May 2026', text:'US$24.81B hi-tech FDI in 5M-2026, +34.9% YoY — semis, electronics, AI driving.', src:'https://mindcron.com/vietnam-high-tech-fdi-value-chain-gap/', change:'new'},
-     {date:'Q1 2026', text:'AI + semiconductor investment momentum tracked through Q1 2026.', src:'https://b-company.jp/update-on-vietnam-ai-and-semiconductor-market-q1-2026', change:null},
+     {date:'Jul 2026', text:'H1 2026 registered FDI US$34.65B, +61% YoY; 2,013 new projects, +87.2% in registered capital.', src:'https://en.vietnamplus.vn/vietnams-fdi-inflows-surge-61-in-h1-post348231.vnp', change:'new'},
+     {date:'Jul 2026', text:'Disbursed FDI US$13.03B in H1 (+11.2%) — highest first-half implementation in ~18 years; 82.6% into manufacturing.', src:'https://vir.com.vn/vietnams-realised-fdi-reaches-five-year-high-in-first-half-156057.html', change:'new'},
    ]},
   {id:'viettel-fab', name:'First domestic chip fab (Viettel)', lane:'industrial',
-   stage:'groundbroken Jan 2026', scale:'32nm target', when:'trial production late 2027',
+   stage:'under construction · Hoa Lac', scale:'US$1.3B · 27 ha', when:'build + tech transfer to end-2027',
    web:'',
-   why:"Viettel broke ground on Vietnam's first chip-fabrication plant in Jan 2026 — the PM wants a domestically-owned chip factory inaugurated within 2026. Fab construction is the most demanding building type there is: cleanrooms, vibration, process MEP.",
-   angle:"Fab + cleanroom projects burn enormous MEP/BIM coordination hours and the ecosystem (suppliers, utilities, housing) builds around them — watch who wins the design packages.",
+   why:"Viettel broke ground in Jan 2026 on Vietnam's first wafer-fabrication plant — <b>27 ha in Hoa Lac Hi-Tech Park, Hanoi, US$1.3B</b>. Construction and technology transfer complete end-2027, then pilot production; 2028–30 is process optimisation. Fab construction is the most demanding building type there is: cleanrooms, vibration isolation, process MEP. The project alone drove much of Hanoi's US$588.2M hi-tech investment intake in H1 2026.",
+   angle:"Fab and cleanroom projects burn enormous MEP/BIM coordination hours, and the ecosystem (suppliers, utilities, worker housing) builds around them for a decade. Watch who wins the design packages.",
    signals:[
-     {date:'Jan 2026', text:"Viettel groundbreaking on Vietnam's first wafer fab; 32nm, trial production from late 2027.", src:'https://www.digitimes.com/news/a20251111VL201/2026-chip-supply-manufacturing-development-online.html', change:null},
-     {date:'2026', text:'Government all-out push to open the first domestically-owned chip plant in 2026.', src:'https://beta-en.mic.gov.vn/viet-nam-to-launch-first-locally-owned-semiconductor-chip-factory-in-2026-197251116105233141.htm', change:null},
+     {date:'Jul 2026', text:"Viettel's US$1.3B fab anchored Hanoi's US$588.2M hi-tech investment attraction in H1 2026.", src:'https://technode.global/2026/07/15/viettels-1-3b-chip-factory-helps-hanoi-attract-588m-in-high-tech-investment/', change:'new'},
+     {date:'Jan 2026', text:'Groundbreaking at Hoa Lac Hi-Tech Park, 27 ha; construction + technology transfer to complete end-2027, then pilot production.', src:'https://technode.global/2026/01/19/viettel-breaks-ground-on-vietnams-first-semiconductor-chip-fabrication-plant/', change:'updated'},
    ]},
   {id:'osat', name:'Chip packaging & testing wave (OSAT)', lane:'industrial',
    stage:'two plants announced', scale:'Bac Ninh + SHTP', when:'2026 launches',
    web:'',
-   why:"FPT announced Vietnam's first domestically-owned semiconductor testing & packaging plant (Bac Ninh, Jan 2026); CT Semiconductor is building a 20,000 m² OSAT facility at Saigon Hi-Tech Park. Each pulls a supplier ecosystem behind it.",
+   why:"FPT announced Vietnam's first domestically-owned semiconductor testing & packaging plant (Bac Ninh, Jan 2026); CT Semiconductor is building a 20,000 m² OSAT facility at Saigon Hi-Tech Park. Vietnam already plays in design, packaging and testing — fabrication is the missing link Viettel is closing — and each new plant pulls a supplier ecosystem behind it.",
    angle:"OSAT plants are precision industrial builds with international process-engineering standards — the design consultancies serving them need exactly the MEP/structural production depth offshore bureaus provide.",
    signals:[
      {date:'Jan 2026', text:'FPT Advanced Semiconductor Testing & Packaging Plant announced for Bac Ninh.', src:'https://vietnamnet.vn/en/vietnam-to-build-its-first-locally-owned-semiconductor-plant-launching-in-2026-2380735.html', change:null},
@@ -241,25 +244,37 @@ const demand = [
    ]},
 
   {id:'dc-boom', name:'Hyperscale data-centre pipeline', lane:'dc',
-   stage:'>500MW announced/underway', scale:'market → US$3.2B by 2031', when:'STT+VNG 60MW lands 2026',
+   stage:'>500MW announced/underway', scale:'market → US$3.2B by 2031', when:'Google + Alibaba ops from 2027',
    web:'',
-   why:"Foreign-ownership caps on data centres were removed in 2024 and the pipeline blew past 500MW: Viettel's 140MW HCMC hyperscale (started May 2025, 24-DC/560MW roadmap to 2030), ST Telemedia + VNG 60MW completing 2026, CMC's US$250M 30→120MW campus, and a US$2B G42–Microsoft–FPT–VinaCapital proposal for HCMC.",
-   angle:"DCs are the most BIM-intensive building type per m² — international operators mandate full coordination models, and Australia's DC boom gives AU-experienced delivery teams directly transferable references. Track who wins the design packages on each campus.",
+   why:"Foreign-ownership caps came off in 2024 and the pipeline blew past 500MW: Viettel's 140MW Tan Phu Trung campus (≈4 ha, up to 10,000 racks, partial opening from Q1 2026), ST Telemedia + VNG 60MW completing 2026, CMC's US$250M 30→120MW build, a US$2B G42 proposal, and an HITC–Evolution Data Centres JV for large-scale development. <b>Google and Alibaba are both expected to run their first hyperscale facilities in HCMC from 2027.</b> BMI now reads Vietnam as Southeast Asia's next data-centre contender as regional capacity shifts.",
+   angle:"DCs are the most BIM-intensive building type per m² — international operators mandate full coordination models, and Australia's DC boom gives AU-experienced delivery teams directly transferable references. A 50MW hyperscale build runs US$300–650M (JLL), so design fees are real. Track who wins the design packages on each campus.",
    signals:[
-     {date:'2026', text:'Pipeline exceeds 500MW across built/announced/planned — among Asia\'s largest emerging DC markets.', src:'https://www.trade.gov/market-intelligence/vietnam-data-centers', change:'new'},
+     {date:'Jul 2026', text:"BMI: Vietnam emerging as SEA's next DC contender amid regional capacity shift; Google and Alibaba first hyperscale sites in HCMC from 2027.", src:'https://technode.global/2026/07/20/vietnam-emerges-as-seas-next-data-center-contender-amid-regional-capacity-shift-bmi/', change:'new'},
+     {date:'2026', text:'Viettel 140MW Tan Phu Trung campus — ~4 ha, up to 10,000 racks, partial opening from Q1 2026.', src:'https://technode.global/2026/07/20/vietnam-emerges-as-seas-next-data-center-contender-amid-regional-capacity-shift-bmi/', change:'updated'},
+     {date:'2026', text:'HITC + Evolution Data Centres announce a JV to develop large-scale data centres in Vietnam.', src:'https://www.einpresswire.com/article/873483392/hitc-and-evolution-data-centres-announce-strategic-joint-venture-to-develop-large-scale-data-centres-in-vietnam', change:'new'},
      {date:'2026', text:'Key investors: Viettel IDC, FPT, CMC, NTT DATA, ST Telemedia, VNPT, Edge Centres.', src:'https://www.globenewswire.com/news-release/2026/01/14/3218469/28124/en/Vietnam-Data-Center-Market-Investment-Analysis-Report-2026-2031-Featuring-Key-DC-Investors-CMC-Edge-Centres-FPT-Hanoi-Telecom-NTT-DATA-ST-Telemedia-Viettel-IDC-VNPT-VNTT.html', change:null},
-     {date:'2025–26', text:'US$7B+ in AI data-centre investment commitments reshaping the market; G42/Microsoft/FPT US$2B HCMC proposal.', src:'https://erp.today/vietnam-draws-more-than-7-billion-in-ai-data-center-investments-reshaping-enterprise-infrastructure', change:null},
+   ]},
+  {id:'dc-power', name:'DC power tariff — the pipeline\'s new brake', lane:'dc',
+   stage:'live policy fight', scale:'+20–55% opex', when:'EVN told to revisit pricing',
+   web:'',
+   why:"Circular <b>60/2025/TT-BCT</b> (2 Dec 2025) lets utilities classify data centres as \"centralised data storage and processing services\" — i.e. on <b>business/commercial</b> electricity tariffs rather than the production rates 100% of Vietnamese DCs previously paid. Reported impact ranges from +20–25% to a <b>+50% jump</b> (CMC says its bills rose >50% across three billing cycles; Viettel and FPT report similar). Sector-wide that's about <b>₫1,000B (≈US$40.5M) a year</b> extra to EVN. Operators have lobbied hard and EVN has been told to apply proper pricing.",
+   angle:"The honest counterweight to the DC lane: an unresolved opex shock can defer campuses that look funded. Treat it as a gate on design-package timing rather than a reason to stop watching — any operator scaling back is an early warning before the drawings stop.",
+   signals:[
+     {date:'2026', text:'Circular 60/2025/TT-BCT reclassifies DC load onto commercial tariffs; ≈₫1,000B (US$40.5M) a year in extra cost sector-wide.', src:'https://vietnamnet.vn/en/new-electricity-pricing-may-cost-data-centers-vnd1-000-billion-annually-2490702.html', change:'new'},
+     {date:'2026', text:'Viettel, FPT and CMC report ~50% operating-cost jumps; EVN told to apply proper pricing for data centres.', src:'https://vietnamnet.vn/en/evn-told-to-apply-proper-electricity-pricing-for-data-centers-2512364.html', change:'new'},
    ]},
 ];
 
 // Policy & structural context
 const policy = [
+  {f:'New Law on Construction in force — 1 July 2026', d:'live', src:'https://www.tilleke.com/insights/vietnam-issues-amended-law-on-construction/',
+   t:"The 2025 Law on Construction (passed 10 Dec 2025) <b>took effect 1 July 2026</b>. It streamlines approvals, decentralises management, adopts international contractual practice, and explicitly promotes <b>BIM</b> plus a <b>national construction database with digital submissions</b>. Seven decrees and four circulars are being drafted by the ministries — covering project classification, digital submission and database management, and technical standards for design documentation. This is the mandate's next gear: BIM stops being a Grade-I/II obligation and starts being the shape of the submission itself. <b>Watch the decrees</b> — that's where the enforceable detail lands."},
   {f:'National BIM mandate — the demand engine', d:'phased', src:'https://globalbim.org/news/info-country/vietnam/',
    t:"Public works <b>Grade I+ must use BIM since 2023</b> (25+ floors / >30,000 m² GFA); <b>Grade II joined from 2025</b>. The BIM model is part of the authority submission — architecture, structure and MEPF in 3D. Domestic capability hasn't caught up: that gap is sellable, and it squeezes mid-tier local contractors toward BIM partners."},
-  {f:'Public-investment surge', d:'2026', src:'https://www.vietnam.vn/en/dau-tu-cong-quy-i-2026-cu-hich-110-nghin-ty-dong-tang-truong-ky-luc-44-6',
-   t:"Record ₫1,008T plan for 2026 (+₫93T vs 2025) chasing a 10% growth target; Q1 disbursement ₫110.3T, <b>+44.6% YoY</b>. Construction-ministry sectors ≈17.2% of GDP. The state is the biggest client in the market right now — and it's the same client enforcing the BIM mandate."},
+  {f:'Public-investment surge — and where it sticks', d:'H1 2026', src:'https://en.sggp.org.vn/public-investment-disbursement-nears-36-percent-in-first-half-of-2026-post127779.html',
+   t:"Record <b>₫1,080T plan for 2026</b> (₫430T central + ₫650.26T local, ≈₫175T above 2025) chasing a double-digit growth target. H1 disbursement reached <b>₫357T ≈ 36% of plan</b> (≈US$13.6B) — but that is still behind schedule, held back by construction-material shortages and fuel/transport price swings that are forcing contract adjustments. The state is the biggest client in the market and the same client enforcing the BIM mandate; the friction is in getting money out the door, not in the pipeline."},
   {f:'Mega-HCMC & provincial mergers', d:'2025–26', src:'https://tokyugardencity.com/en/news/khoi-cong-du-an-midori-park-the-ten-ii/',
-   t:"Administrative reorganisation has redrawn the map: Binh Duong New City is now positioned as the <b>\"Science & Technology City\" of northern HCMC</b>, and the HSR corridor spans 15 (merged) provinces. Approval pathways and provincial counterparties have changed — worth re-verifying who signs what before bidding."},
+   t:"Administrative reorganisation has redrawn the map: Binh Duong New City is now positioned as the <b>\"Science & Technology City\" of northern HCMC</b>, and the HSR corridor spans 15 (merged) provinces. A further wave of laws and decrees also landed on 1 July 2026 across tax, digital transformation and construction. Approval pathways and provincial counterparties have changed — re-verify who signs what before bidding."},
 ];
 
 // Players on home turf — type: intl | bureau | gcc ; tier: high | medium | low
@@ -273,23 +288,32 @@ const rivals = [
   {id:'meinhardt', name:'Meinhardt Vietnam', type:'intl', tier:'high',
    hq:'HCMC · Hanoi · Danang', head:'300+ in VN',
    web:'https://meinhardt.com.vn/',
-   why:"The closest structural analogue in-country: international engineering brand with <b>300+ Vietnam-based staff</b> doing full multidisciplinary delivery (and exporting production globally from the VN cost base). Competes for the same FDI/international projects AND the same HCMC/Hanoi engineers.",
+   why:"International engineering brand with <b>300+ Vietnam-based staff</b> doing full multidisciplinary delivery, and exporting production globally from the Vietnamese cost base. Competes for the same FDI/international projects AND the same HCMC/Hanoi engineers.",
    signals:[
+     {date:'2026', text:'Running a 2026 recruitment push across BIM, architecture, mechanical, electrical and civil disciplines.', src:'https://constructionplacement.org/meinhardt-group-recruitment-2026/', change:'new'},
      {date:'2026', text:'Hanoi + Danang offices alongside HCMC; 300+ full-time staff in Vietnam.', src:'https://meinhardtgroup.com/offices/vietnam/1000/', change:null},
    ]},
-  {id:'artelia', name:'Artelia Vietnam', type:'intl', tier:'high',
-   hq:'Hanoi · HCMC', head:'French group',
-   web:'https://arteliagroup.vn/projects/',
-   why:"<b>Rival and channel at once.</b> Just landed on the HSR consultancy (with INECO + a local rail partner), did the Metropole renovation and the Noi Bai master-plan study, active in ports/renewables/LNG. They compete for design mandates — but design winners need production capacity, which Vietnam-based BIM teams sell.",
+  {id:'bimfactory', name:'The BIM Factory', type:'bureau', tier:'high',
+   hq:'HCMC hub · Singapore', head:'est. 2014',
+   web:'https://www.the-bimfactory.com/',
+   why:"An HCMC <i>production hub</i> with a Singapore coordinating presence, selling the full offshore digital-engineering stack: full-lifecycle BIM, scan-to-BIM, digital twins, architecture/interior documentation and staff augmentation, plus modular/DfMA. Claims 650+ projects since 2014 across <b>20+ countries including Australia</b>, 89% repeat clients. Competes for the same export work <i>and</i> the same HCMC modellers.",
    signals:[
-     {date:'Feb 2026', text:'Press release: Artelia consortium on the Hanoi–HCMC high-speed rail.', src:'https://www.arteliagroup.com/wp-content/uploads/2026/02/Artelia-Press-Release-High-speed-Rail-Vietnam-25-February-2026.pdf', change:'new'},
-     {date:'2025–26', text:'Noi Bai master-plan study for CAAV; transport, ports and renewables portfolio.', src:'https://www.developmentaid.org/organizations/view/37496/artelia-vietnam', change:null},
+     {date:'Jul 2026', text:'Positions HCMC as its production hub serving ME/EU/Asia/US/AUS — 650+ projects, 95% on-time, 89% repeat.', src:'https://www.the-bimfactory.com/', change:'new'},
+   ]},
+  {id:'artelia', name:'Artelia Vietnam', type:'intl', tier:'high',
+   hq:'Hanoi · HCMC', head:'20 yrs in VN',
+   web:'https://arteliagroup.vn/projects/',
+   why:"<b>Rival and channel at once.</b> Twenty years in-country, landed on the HSR consultancy (with INECO + a local rail partner), did the Metropole renovation and the Noi Bai master-plan study, active in ports/renewables/LNG. They compete for design mandates — but design winners need production capacity behind them.",
+   signals:[
+     {date:'2026', text:'Twenty years of Vietnam presence across building & industry, energy, water, transport and urban development.', src:'https://arteliagroup.vn/', change:'updated'},
+     {date:'Feb 2026', text:'Artelia consortium confirmed on the Hanoi–HCMC high-speed rail consultancy.', src:'https://www.arteliagroup.com/wp-content/uploads/2026/02/Artelia-Press-Release-High-speed-Rail-Vietnam-25-February-2026.pdf', change:null},
    ]},
   {id:'arup', name:'Arup Vietnam', type:'intl', tier:'medium',
-   hq:'HCMC', head:'—',
+   hq:'HCMC', head:'growing BIM team',
    web:'https://www.arup.com/offices/vietnam',
-   why:"High-end niche player from an HCMC base — Landmark 81 heritage, currently doing national advisory (World Bank / MOIT / MOT e-mobility roadmap). Premium positioning, limited production-volume overlap; medium because they shape specs on the projects everyone else delivers.",
+   why:"High-end niche player from an HCMC base — Landmark 81 heritage, national advisory work (World Bank / MOIT / MOT e-mobility roadmap). But it is now <b>recruiting MEP BIM modellers into a \"growing BIM team in Vietnam\" that supports broader Southeast Asia and APAC work</b> — a Vietnam production capability serving other markets. That is the capability-centre pattern described in the watch card below, arriving from an international engineering brand rather than a bureau. Scale is unconfirmed, so the tier holds at medium — <b>but this is the card to re-check next pass</b>.",
    signals:[
+     {date:'Jul 2026', text:'Recruiting MEP BIM Modeller (2–5 yrs) in HCMC for a growing Vietnam BIM team supporting SEA/APAC initiatives — scale unconfirmed.', src:'https://www.monster.com.vn/job/bim-modeller-mep-arup-ho-chi-minh-44315051', change:'new'},
      {date:'2025–26', text:'National e-mobility roadmap for World Bank + ministries; iconic-infrastructure track record.', src:'https://www.arup.com/en-us/projects/e-mobility-roadmap-for-vietnam/', change:null},
    ]},
   {id:'harmony', name:'Harmony AT', type:'bureau', tier:'medium',
@@ -301,16 +325,24 @@ const rivals = [
    ]},
   {id:'vibim-vn', name:'ViBIM', type:'bureau', tier:'low',
    hq:'Hanoi', head:'est. 2014',
-   why:"Established Hanoi bureau delivering UK/US/AU/CA/JP projects offshore — bidding the same talent pool and positioned to pivot onto domestic-mandate work as enforcement tightens.",
    web:'https://vibimglobal.com',
+   why:"Hanoi-based bureau delivering UK/US/AU/CA/JP projects and pushing into the Australian market via trade shows — bidding the same talent pool, and a candidate to pivot onto domestic-mandate work.",
    signals:[
      {date:'2026', text:'8+ years delivering UK/US/AU/CA/JP projects from Hanoi.', src:'https://www.linkedin.com/company/vibim', change:null},
    ]},
-  {id:'gcc-vn', name:'GCC wave reaching Vietnam', type:'gcc', tier:'low',
+  {id:'intes', name:'IntES', type:'bureau', tier:'low',
+   hq:'HCMC · Hanoi', head:'—',
+   web:'https://int-es.com/engineering-consultancy/consultancy-services/engineering-consultants-vietnam/',
+   why:"Markets engineering-consultancy delivery from teams in <b>both HCMC and Hanoi</b>. Thin public signal on headcount or client mix, so it sits on watch rather than in a tier — noted so it isn't rediscovered from scratch next pass.",
+   signals:[
+     {date:'2026', text:'Advertises HCMC + Hanoi engineering-consultancy teams — scale and client mix unverified.', src:'https://int-es.com/engineering-consultancy/consultancy-services/engineering-consultants-vietnam/', change:'new'},
+   ]},
+  {id:'gcc-vn', name:'GCC wave reaching Vietnam', type:'gcc', tier:'medium',
    hq:'HCMC-centred', head:'100+ tech GCCs in 5 yrs',
    web:'',
-   why:"HCMC is being marketed as the next-gen Global Capability Centre hub — 100+ technical GCCs opened in five years, market forecast US$18.1B in 2026 → US$30.8B by 2031, incentives under Decrees 10/2024 & 182/2024. <b>No named AEC design-centre yet</b> — the trigger to watch is an international consultancy opening its own Vietnam delivery centre: that tightens the talent pool AND erodes the case for outsourcing.",
+   why:"HCMC is being marketed as the next-gen Global Capability Centre hub — 100+ technical GCCs opened in five years, market forecast US$18.1B in 2026 → US$30.8B by 2031, incentives under Decrees 10/2024 & 182/2024. <b>Re-tiered low → medium this pass:</b> still no Western consultancy announcing a Vietnam AEC design centre, but Arup is now visibly building a Vietnam BIM team that serves SEA/APAC work — the trigger pattern in embryo from inside the engineering sector. A named AU/UK design-centre announcement remains the event to watch: it would reset both the local talent market and the offshore-delivery value proposition.",
    signals:[
+     {date:'Jul 2026', text:'First AEC-sector instance of the pattern: Arup hiring into a Vietnam BIM team supporting SEA/APAC delivery.', src:'https://www.monster.com.vn/job/bim-modeller-mep-arup-ho-chi-minh-44315051', change:'new'},
      {date:'2026', text:'HCMC pitched as magnet for next-generation GCCs (talent + cost + office supply).', src:'https://en.vietnamplus.vn/ho-chi-minh-city-a-magnet-for-global-capability-centres-post336896.vnp', change:null},
      {date:'2026', text:'VN GCC market: US$16.3B (2025) → US$18.1B (2026), 11.3% CAGR to 2031.', src:'https://www.mordorintelligence.com/industry-reports/vietnam-global-capability-centers-market', change:null},
    ]},
@@ -319,9 +351,9 @@ const rivals = [
 // Japan lane
 const tokyu = [
   {f:'Becamex Tokyu — live pipeline in Binh Duong', d:'2026–28', src:'https://tokyugardencity.com/en/news/khoi-cong-du-an-midori-park-the-ten-ii/', neu:true,
-   t:"Tokyu's JV with Becamex has <b>three towers in flight</b>: MIDORI PARK The TEN (300 units, completing summer 2026), The NEST (972 units, winter 2026) and The TEN II (374 units, groundbroken 19 Mar 2026 → 2028) — all inside Binh Duong New City, freshly rebranded the \"Science & Technology City\" of northern HCMC. A steady, BIM-ready development pipeline."},
-  {f:'Japanese contractors in Vietnam', d:'verify next refresh', src:'', vflag:true,
-   t:"Shimizu, Obayashi, Taisei and the Korean majors (Hyundai E&C, Lotte) historically anchor the FDI build market. No fresh signal pulled this pass — flagged for the next refresh rather than asserted."},
+   t:"Tokyu's JV with Becamex has <b>three towers in flight</b> inside the 63-ha MIDORI PARK: <b>The TEN</b> (300 units over 10 floors, handover autumn 2026 — the JV's most premium Binh Duong product and the first there with a communal bathing facility), <b>The NEST</b> (972 units, groundbroken Mar 2025 as the JV's fifth housing project) and <b>The TEN II</b> (374 units, groundbroken 19 Mar 2026 → 2028, built on a \"Wellness\" brief with low-emission materials). All inside Binh Duong New City, freshly rebranded the \"Science & Technology City\" of northern HCMC. A steady, BIM-ready development pipeline."},
+  {f:'Japanese contractors in Vietnam', d:'Jul 2026', src:'https://vir.com.vn/hubexo-asia-awards-honour-vietnams-top-architecture-and-construction-firms-154136.html',
+   t:"Shimizu, Obayashi, Taisei and the Korean majors (Hyundai E&C, Lotte) anchor the FDI build market. First hard signal this pass: <b>Obayashi Vietnam was named a top contractor at the 2026 Hubexo Asia Awards</b> — the local Japanese majors are being recognised as tier-one delivery in-country. No specific 2026 contract awards surfaced in public reporting."},
 ];
 
 function esc(s){return (s==null?'':String(s)).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
